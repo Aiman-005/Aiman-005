@@ -25,6 +25,8 @@ I also serve as a **Teaching Assistant** at FAST-NUCES, with past and current co
 
 | Project | Description | Tech |
 |--------|-------------|------|
+| [ExpenseMate](https://github.com/ayesha3101/ExpenseMate) | Personal budget management web application with transaction tracking, budgets, savings goals, dashboard, and CSV import/export | Python, Flask, HTML, CSS |
+| [Test Suite Optimizer](https://github.com/Aiman-005/Test_suite_Optimizer) | AI-based test suite optimization tool that selects tests using code coverage and execution time, with multiple optimization algorithms and performance analysis | Python, Streamlit, Pytest, Scikit-learn, Plotly |
 | [Virtual Stock Trading Simulator](#) | Stock market system with real-time APIs, 5 custom DSA implementations, and Gemini AI chatbot | Python, Gemini API, Yahoo Finance API |
 | [Color Hunt Game](https://github.com/Aiman-005/Projects/tree/main/OOP%20Project) | Multi-level GUI color identification game with two modes, sound, and score tracking | Java, Java Swing |
 | [Mock Examination System](https://github.com/Aiman-005/Projects/blob/main/MOCK%20EXAMINATION%20(COAL%20PROJECT%20CODE)) | Fully functional quiz system with login, random question generation, and result analysis | x86 Assembly, MASM, Irvine32 |
