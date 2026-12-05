@@ -48,8 +48,9 @@ I also serve as a **Teaching Assistant** at FAST-NUCES, with past and current co
 
 ## 📊 GitHub Stats
 
-![Aiman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aiman-005&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aiman-005&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aiman-005&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aiman-005&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
