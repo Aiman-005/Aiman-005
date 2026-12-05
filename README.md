@@ -43,7 +43,7 @@ I also serve as a **Teaching Assistant** at FAST-NUCES, with past and current co
 - ⌨️ **Coders Cup 2025** — FAST-NUCES
 - 🔧 **Dev Day '25** — Competitive Programming
 - 🏁 **EmpowerFest '25** — Tech Hurdle
-
+- 👩‍💻 **Women Tech Quest '26, 10 Pearls**
 ---
 
 ## 📊 GitHub Stats
